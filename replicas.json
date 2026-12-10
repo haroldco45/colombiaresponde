@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-08T22:09:08.621Z",
+  "actualizado": "2026-12-10T01:11:35.048Z",
   "fuente": "USGS Earthquake Hazards Program",
   "criterio": "M3+ · 300 km del epicentro · 7 días",
-  "sismos": [
-    {
-      "mag": 4.6,
-      "lugar": "ESE of Bagadó",
-      "fecha": "2026-12-01T15:27:16.225Z",
-      "prof": 112
-    }
-  ]
+  "sismos": []
 }
