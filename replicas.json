@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-16T20:06:12.023Z",
+  "actualizado": "2026-12-17T16:59:50.002Z",
   "fuente": "USGS Earthquake Hazards Program",
   "criterio": "M3+ · 300 km del epicentro · 7 días",
-  "sismos": [
-    {
-      "mag": 4.5,
-      "lugar": "W of Pizarro",
-      "fecha": "2026-12-09T22:28:35.760Z",
-      "prof": 10
-    }
-  ]
+  "sismos": []
 }
