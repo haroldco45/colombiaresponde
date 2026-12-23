@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-22T17:47:03.199Z",
+  "actualizado": "2026-12-23T17:40:10.343Z",
   "fuente": "USGS Earthquake Hazards Program",
   "criterio": "M3+ · 300 km del epicentro · 7 días",
-  "sismos": []
+  "sismos": [
+    {
+      "mag": 4.7,
+      "lugar": "WSW of Santa Genoveva de Docordó",
+      "fecha": "2026-12-22T19:55:01.062Z",
+      "prof": 10
+    }
+  ]
 }
